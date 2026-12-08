@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Husna Vacations//BB10 Itinerary//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mon-1-00-pm-pop-up-dominican-chicken-beef-chimi@bb10.husna.com
+DTSTAMP:20261208T012618Z
+DTSTART:20261221T170000Z
+DTEND:20261221T190000Z
+SUMMARY:Pop-Up: Dominican Chicken & Beef Chimi
+LOCATION:Aqua Nick\, Nickelodeon Punta Cana
+DESCRIPTION:https://husna.com/itinerary-beach-beyond-punta-cana-2026#itinerary/mon/mon-1-00-pm-pop-up-dominican-chicken-beef-chimi
+URL:https://husna.com/itinerary-beach-beyond-punta-cana-2026#itinerary/mon/mon-1-00-pm-pop-up-dominican-chicken-beef-chimi
+END:VEVENT
+END:VCALENDAR

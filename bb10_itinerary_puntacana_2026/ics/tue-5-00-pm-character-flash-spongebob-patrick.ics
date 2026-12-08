@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Husna Vacations//BB10 Itinerary//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tue-5-00-pm-character-flash-spongebob-patrick@bb10.husna.com
+DTSTAMP:20261208T012618Z
+DTSTART:20261222T210000Z
+DTEND:20261222T220000Z
+SUMMARY:Character Flash: SpongeBob & Patrick
+LOCATION:Show Lounge\, Nickelodeon Punta Cana
+DESCRIPTION:https://husna.com/itinerary-beach-beyond-punta-cana-2026#itinerary/tue/tue-5-00-pm-character-flash-spongebob-patrick
+URL:https://husna.com/itinerary-beach-beyond-punta-cana-2026#itinerary/tue/tue-5-00-pm-character-flash-spongebob-patrick
+END:VEVENT
+END:VCALENDAR

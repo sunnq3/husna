@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Husna Vacations//BB10 Itinerary//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mon-6-00-pm-dinner-buffet-american@bb10.husna.com
+DTSTAMP:20261208T012618Z
+DTSTART:20261221T220000Z
+DTEND:20261222T020000Z
+SUMMARY:Dinner Buffet: American
+LOCATION:Explorer's Table\, Nickelodeon Punta Cana
+DESCRIPTION:No reservations needed\nhttps://husna.com/itinerary-beach-beyond-punta-cana-2026#itinerary/mon/mon-6-00-pm-dinner-buffet-american
+URL:https://husna.com/itinerary-beach-beyond-punta-cana-2026#itinerary/mon/mon-6-00-pm-dinner-buffet-american
+END:VEVENT
+END:VCALENDAR

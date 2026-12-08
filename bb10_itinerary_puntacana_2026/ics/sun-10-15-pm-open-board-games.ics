@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Husna Vacations//BB10 Itinerary//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sun-10-15-pm-open-board-games@bb10.husna.com
+DTSTAMP:20261208T012618Z
+DTSTART:20261221T021500Z
+DTEND:20261221T030000Z
+SUMMARY:Open Board Games
+LOCATION:Explorer's Table Terrace\, Nickelodeon Punta Cana
+DESCRIPTION:Card games & other games · family\nhttps://husna.com/itinerary-beach-beyond-punta-cana-2026#itinerary/sun/sun-10-15-pm-open-board-games
+URL:https://husna.com/itinerary-beach-beyond-punta-cana-2026#itinerary/sun/sun-10-15-pm-open-board-games
+END:VEVENT
+END:VCALENDAR

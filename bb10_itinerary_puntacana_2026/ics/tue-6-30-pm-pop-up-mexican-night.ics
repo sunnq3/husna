@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Husna Vacations//BB10 Itinerary//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tue-6-30-pm-pop-up-mexican-night@bb10.husna.com
+DTSTAMP:20261208T012618Z
+DTSTART:20261222T223000Z
+DTEND:20261223T010000Z
+SUMMARY:Pop-Up: Mexican Night
+LOCATION:Gourmet Village\, Nickelodeon Punta Cana
+DESCRIPTION:Photo op with cultural dresses\nhttps://husna.com/itinerary-beach-beyond-punta-cana-2026#itinerary/tue/tue-6-30-pm-pop-up-mexican-night
+URL:https://husna.com/itinerary-beach-beyond-punta-cana-2026#itinerary/tue/tue-6-30-pm-pop-up-mexican-night
+END:VEVENT
+END:VCALENDAR

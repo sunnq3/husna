@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Husna Vacations//BB10 Itinerary//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sun-1-00-pm-pop-up-ceviche-tuna-tostadas@bb10.husna.com
+DTSTAMP:20261208T012618Z
+DTSTART:20261220T170000Z
+DTEND:20261220T190000Z
+SUMMARY:Pop-Up: Ceviche & Tuna Tostadas
+LOCATION:Aqua Nick\, Nickelodeon Punta Cana
+DESCRIPTION:https://husna.com/itinerary-beach-beyond-punta-cana-2026#itinerary/sun/sun-1-00-pm-pop-up-ceviche-tuna-tostadas
+URL:https://husna.com/itinerary-beach-beyond-punta-cana-2026#itinerary/sun/sun-1-00-pm-pop-up-ceviche-tuna-tostadas
+END:VEVENT
+END:VCALENDAR

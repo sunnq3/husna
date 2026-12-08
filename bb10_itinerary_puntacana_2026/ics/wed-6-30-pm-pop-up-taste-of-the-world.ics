@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Husna Vacations//BB10 Itinerary//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wed-6-30-pm-pop-up-taste-of-the-world@bb10.husna.com
+DTSTAMP:20261208T012618Z
+DTSTART:20261223T223000Z
+DTEND:20261224T010000Z
+SUMMARY:Pop-Up: Taste of the World
+LOCATION:Gourmet Village\, Nickelodeon Punta Cana
+DESCRIPTION:https://husna.com/itinerary-beach-beyond-punta-cana-2026#itinerary/wed/wed-6-30-pm-pop-up-taste-of-the-world
+URL:https://husna.com/itinerary-beach-beyond-punta-cana-2026#itinerary/wed/wed-6-30-pm-pop-up-taste-of-the-world
+END:VEVENT
+END:VCALENDAR
