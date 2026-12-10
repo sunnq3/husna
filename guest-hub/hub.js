@@ -28,6 +28,8 @@
     },
     // Newest first. "added" drives the NEW badge. Optional "until" hides the row after that date.
     emails: [
+      { title: 'Before You Board',                 date: 'Dec 4',  added: '2026-12-04', url: 'http://eepurl.com/DiI9UYjRul' },
+      { title: 'Pack list',                        date: 'Dec 2',  added: '2026-12-02', url: 'http://eepurl.com/DThRO1QTau' },
       { title: 'Competitions',                     date: 'Nov 23', added: '2026-11-23', url: 'http://eepurl.com/v6eFz44XcZ' },
       { title: '30 families in Gaza need shelter',  date: 'Nov 17', added: '2026-11-17', url: 'http://eepurl.com/7XaQXQMnuN' },
       { title: 'Special guests announcement',     date: 'Nov 7',  added: '2026-11-07', url: 'http://eepurl.com/CaUkaMZ1he' },
