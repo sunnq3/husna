@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Husna Vacations//BB10 Itinerary//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wed-8-30-pm-pre-show-ilmpossible-game-show@bb10.husna.com
+DTSTAMP:20261210T041936Z
+DTSTART:20261224T003000Z
+DTEND:20261224T010000Z
+SUMMARY:Pre-show: Ilmpossible Game Show
+LOCATION:Gourmet Village\, Nickelodeon Punta Cana
+DESCRIPTION:30 minutes\, before the Grand Finale\nhttps://husna.com/itinerary-beach-beyond-punta-cana-2026#itinerary/wed/wed-8-30-pm-pre-show-ilmpossible-game-show
+URL:https://husna.com/itinerary-beach-beyond-punta-cana-2026#itinerary/wed/wed-8-30-pm-pre-show-ilmpossible-game-show
+END:VEVENT
+END:VCALENDAR
