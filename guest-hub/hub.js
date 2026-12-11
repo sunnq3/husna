@@ -100,6 +100,19 @@
       ]
     },
 
+    // Before You Board tile (Before you go): a plain link to the BYB page on husna.com.
+    byb: { url: 'https://husna.com/byb/', title: 'Before You Board', sub: 'Read before you fly' },
+
+    // Karisma app sheet (At the resort): dinner reservations are made in the resort's app.
+    karisma: {
+      title: 'Karisma app', sub: 'Dinner reservations',
+      lead: 'Dinner at the \u00e0 la carte restaurants is booked in the resort\u2019s Karisma Hotels & Resorts app. Download it before you arrive and sign in with your room once you check in.',
+      window: 'Booking window: 9 AM \u2013 3 PM daily, for that evening.',
+      ios: 'https://apps.apple.com/ca/app/karisma-hotels-resorts/id1457603752',
+      android: 'https://play.google.com/store/apps/details?id=com.potokapp.gakarisma&hl=en_CA',
+      note: 'The buffet at Explorer\u2019s Table never needs a reservation.'
+    },
+
     // Packing checklist (Checklist tile), from the "What Do I Pack?" email. Checked items persist on the guest's phone. Edit here; no WordPress change needed.
     checklist: {
       intro: 'Time to start packing for Punta Cana. Travelling light is always easier for you and your family as you move from airport to resort to excursion, so pack travel-sized products and roll, don’t fold.',
@@ -460,6 +473,38 @@
     const esc = v => String(v).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
     const chev = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>';
     list.innerHTML = F.map((f, i) => `<details name="hh-faq"${i ? '' : ' open'}><summary>${esc(f.q)}${chev}</summary><p>${esc(f.a)}</p></details>`).join('');
+  })();
+
+  /* Before You Board tile + Karisma app sheet, built from CONFIG · © 2026 Saaima Saleh */
+  (function bybAndKarisma(){
+    const IMG = (document.currentScript && document.currentScript.src || 'https://sunnq3.github.io/husna/guest-hub/hub.js').replace(/[^/]*$/, '') + 'img/';
+    const esc = v => String(v).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    const chev = '<svg class="hh-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
+    const gridOf = key => { const i = root.querySelector(`.hh-tile img[data-src="${key}"]`); return i && i.closest('.hh-grid'); };
+    const B = CONFIG.byb, g1 = gridOf('checklist') || gridOf('transfers');
+    if (B && g1 && !root.querySelector('.hh-tile--byb')) g1.insertAdjacentHTML('beforeend', `
+      <a class="hh-tile hh-tile--byb" href="${B.url}"><img src="${IMG}th-byb.jpg" alt=""><span class="hh-tile__txt"><b>${esc(B.title)}</b><span>${esc(B.sub)}</span></span></a>`);
+    const K = CONFIG.karisma, g2 = gridOf('competitions') || gridOf('maps');
+    if (!K || !g2 || root.querySelector('#hh-karisma')) return;
+    const comp = root.querySelector('.hh-tile img[data-src="competitions"]'); const last = comp && comp.closest('.hh-tile');
+    const tile = document.createElement('button'); tile.type = 'button'; tile.className = 'hh-tile hh-tile--karisma'; tile.dataset.open = 'hh-karisma';
+    tile.innerHTML = `<img src="${IMG}th-karisma.jpg" alt=""><span class="hh-tile__txt"><b>${esc(K.title)}</b><span>${esc(K.sub)}</span></span>`;
+    if (last) last.before(tile); else g2.appendChild(tile);
+    const apple = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8 2.1-1.2 2.9-2.4c.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.5-1-2.5-3.8zM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.9-1 2.9 1.1.1 2.2-.6 2.8-1.4z"/></svg>';
+    const play = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5v17l10-8.5-10-8.5z"/><path d="M5 3.5l13.5 7.6a1 1 0 0 1 0 1.8L5 20.5"/></svg>';
+    const ext = 'target="_blank" rel="noopener" data-elementor-open-lightbox="no"';
+    root.insertAdjacentHTML('beforeend', `
+    <dialog class="hh-sheet hh-dlg" id="hh-karisma" aria-labelledby="hh-karisma-t">
+      <div class="hh-sheet__head"><div><span class="hh-eyebrow">At the resort</span><h2 id="hh-karisma-t">${esc(K.title)}</h2></div>
+        <button class="hh-x" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+      <p class="hh-lead">${esc(K.lead)}</p>
+      <p class="hh-karisma__win">${esc(K.window)}</p>
+      <div class="hh-rows">
+        <a href="${K.ios}" ${ext}><span class="hh-ico">${apple}</span><span class="hh-row__t"><b>App Store</b><span>iPhone &amp; iPad</span></span>${chev}</a>
+        <a href="${K.android}" ${ext}><span class="hh-ico">${play}</span><span class="hh-row__t"><b>Google Play</b><span>Android</span></span>${chev}</a>
+      </div>
+      <p class="hh-cg__note">${esc(K.note)}</p>
+    </dialog>`);
   })();
 
   /* checklist: panel + tappable list built from CONFIG.checklist; checks persist per phone · © 2026 Saaima Saleh */

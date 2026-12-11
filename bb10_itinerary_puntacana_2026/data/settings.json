@@ -22,7 +22,7 @@
     "brx":        { "text": "Book with BRX",          "url": "https://husnabrx.com/" },
     "waiver":     { "text": "Sign the waiver",        "url": "https://forms.gle/zLJ5QVQtbrGdwwiH7" },
     "spa":        { "text": "Email the spa to book",  "email": "madrian@nick-resorts.com", "subject": "Husna Group Spa Booking | HUSNA ID: ", "body": "Hi Milena,\n\nI'd like to book a spa treatment during Beach & Beyond ({day}).\n\nTreatments:\nPreferred day & time:\nNumber of guests:\nFemale or male therapist:\n\n" },
-    "dinnerApp":  { "text": "Book on the resort app", "url": "" },
+    "dinnerApp":  { "text": "Book in the Karisma app", "url": "https://husna.com/beach-beyond-punta-cana-2026-dashboard/#karisma" },
     "nickEmail":  {
       "text": "Email to book",
       "email": "jesantos@nick-resorts.com",

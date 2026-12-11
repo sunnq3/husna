@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:tue-7-00-am-breakfast-buffet@bb10.husna.com
-DTSTAMP:20261210T233415Z
+DTSTAMP:20261211T224356Z
 DTSTART:20261222T110000Z
 DTEND:20261222T150000Z
 SUMMARY:Breakfast Buffet
-LOCATION:Explorer's Table\, Nickelodeon Punta Cana
+LOCATION:Explorer's Table\, Verdello & Burgers\, Nickelodeon Punta Cana
 DESCRIPTION:https://husna.com/itinerary-beach-beyond-punta-cana-2026#itinerary/tue/tue-7-00-am-breakfast-buffet
 URL:https://husna.com/itinerary-beach-beyond-punta-cana-2026#itinerary/tue/tue-7-00-am-breakfast-buffet
 END:VEVENT

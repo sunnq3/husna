@@ -262,6 +262,9 @@ body:has(#husna-hub) .elementor-widget-html{margin-bottom:0 !important}
   #husna-hub .hh-faq p{padding:0 0 14px;font-size:15px;line-height:1.45;font-weight:300}
 
   /* maps viewer */
+  /* Karisma app sheet · © 2026 Saaima Saleh */
+  #husna-hub .hh-karisma__win{font-family:var(--font-head);font-size:13px;font-weight:600;color:var(--blue-deep);background:var(--blue-mist);border-radius:12px;padding:10px 14px;margin:4px 0 2px}
+
   /* packing checklist · © 2026 Saaima Saleh */
   #husna-hub .hh-pack .hh-dlg__body{gap:12px}
   #husna-hub .hh-pack .hh-dlg__body > *{flex:none}
