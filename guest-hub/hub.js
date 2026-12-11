@@ -105,12 +105,11 @@
 
     // Karisma app sheet (At the resort): dinner reservations are made in the resort's app.
     karisma: {
-      title: 'Karisma app', sub: 'Dinner reservations',
-      lead: 'Dinner at the \u00e0 la carte restaurants is booked in the resort\u2019s Karisma Hotels & Resorts app. Download it before you arrive and sign in with your room once you check in.',
-      window: 'Booking window: 9 AM \u2013 3 PM daily, for that evening.',
+      title: 'Karisma app', sub: 'Restaurant hours & menus',
+      lead: 'The resort\u2019s Karisma Hotels & Resorts app has every restaurant\u2019s opening hours and menus, so you can plan where to eat each day. Download it before you arrive.',
       ios: 'https://apps.apple.com/ca/app/karisma-hotels-resorts/id1457603752',
       android: 'https://play.google.com/store/apps/details?id=com.potokapp.gakarisma&hl=en_CA',
-      note: 'The buffet at Explorer\u2019s Table never needs a reservation.'
+      note: 'Dinner reservations are made separately \u2014 the QR code and link are coming to this page.'
     },
 
     // Packing checklist (Checklist tile), from the "What Do I Pack?" email. Checked items persist on the guest's phone. Edit here; no WordPress change needed.
@@ -498,7 +497,7 @@
       <div class="hh-sheet__head"><div><span class="hh-eyebrow">At the resort</span><h2 id="hh-karisma-t">${esc(K.title)}</h2></div>
         <button class="hh-x" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
       <p class="hh-lead">${esc(K.lead)}</p>
-      <p class="hh-karisma__win">${esc(K.window)}</p>
+      ${K.window ? `<p class="hh-karisma__win">${esc(K.window)}</p>` : ''}
       <div class="hh-rows">
         <a href="${K.ios}" ${ext}><span class="hh-ico">${apple}</span><span class="hh-row__t"><b>App Store</b><span>iPhone &amp; iPad</span></span>${chev}</a>
         <a href="${K.android}" ${ext}><span class="hh-ico">${play}</span><span class="hh-row__t"><b>Google Play</b><span>Android</span></span>${chev}</a>
