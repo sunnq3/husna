@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Husna Vacations//BB10 Itinerary//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wed-7-00-am-breakfast@bb10.husna.com
+DTSTAMP:20261215T224834Z
+DTSTART:20261223T110000Z
+DTEND:20261223T150000Z
+SUMMARY:Breakfast
+LOCATION:Explorer's Table\, Verdello & Burgers\, Nickelodeon Punta Cana
+DESCRIPTION:https://husna.com/itinerary-beach-beyond-punta-cana-2026#itinerary/wed/wed-7-00-am-breakfast
+URL:https://husna.com/itinerary-beach-beyond-punta-cana-2026#itinerary/wed/wed-7-00-am-breakfast
+END:VEVENT
+END:VCALENDAR
