@@ -296,7 +296,7 @@
       {"start": "6:30 PM", "end": "9:00 PM", "title": "Pop-Up: Mexican Night", "cat": "food", "location": "Gourmet Village", "note": "Photo op with cultural dresses"},
       {"start": "6:45 PM", "title": "Super Sliming: Sunset Edition", "cat": "sliming", "location": "Aqua Nick"},
       {"start": "7:00 PM", "title": "Ninja Turtle Power Dinner", "cat": "nick", "location": "Nick Bistro", "note": "Reservation & payment required", "link": "nickEmail"},
-      {"start": "7:00 PM", "title": "Illusion Show", "cat": "husna", "location": "Show Lounge", "tbc": true},
+      {"start": "7:00 PM", "title": "Illusion Show", "cat": "husna", "location": "Show Lounge"},
       {"start": "7:30 PM", "title": "Isha · Second Jama'ah", "cat": "husna", "note": "Make your own jama'ah"},
       {"start": "8:30 PM", "end": "9:00 PM", "title": "Nasheed Karaoke with Ilyas Mao & Amin Davis", "cat": "husna", "location": "Gourmet Village"},
       {"start": "9:00 PM", "title": "The Husna Night Show: Palestine in Our Hearts", "cat": "husna", "location": "Gourmet Village", "icon": "flag-ps"},
