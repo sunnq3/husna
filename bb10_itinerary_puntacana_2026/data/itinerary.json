@@ -27,7 +27,7 @@
       {"start": "6:45 AM", "title": "Fajr", "cat": "husna", "note": "Make your own jama'ah"},
       {"start": "7:00 AM", "end": "11:00 PM", "title": "Sweetery", "cat": "food", "location": "Gourmet Village"},
       {"heading": "Breakfast"},
-      {"start": "7:00 AM", "end": "11:00 AM", "title": "Breakfast Buffet", "cat": "food", "location": "Explorer's Table, Verdello & Burgers"},
+      {"start": "7:00 AM", "end": "11:00 AM", "title": "Breakfast", "cat": "food", "location": "Explorer's Table, Verdello & Burgers"},
       {"start": "8:00 AM", "end": "5:00 PM", "title": "Gazebo Concierge", "cat": "hours", "location": "Front of each building", "note": "Help with booking non-inclusive activities and special requests"},
       {"start": "8:00 AM", "end": "7:00 PM", "title": "Spa Time", "cat": "husna", "location": "Vassa Spa (Gourmet Village)", "note": "Open to everyone · reservations required", "link": "spa"},
       {"start": "10:00 AM", "end": "5:00 PM", "title": "Aqua Nick", "cat": "hours"},
