@@ -485,12 +485,12 @@
     const gridOf = key => { const i = root.querySelector(`.hh-tile img[data-src="${key}"]`); return i && i.closest('.hh-grid'); };
     const B = CONFIG.byb, g1 = gridOf('checklist') || gridOf('transfers');
     if (B && g1 && !root.querySelector('.hh-tile--byb')) g1.insertAdjacentHTML('beforeend', `
-      <a class="hh-tile hh-tile--byb" href="${B.url}"><img src="${IMG}th-byb.jpg" alt=""><span class="hh-tile__txt"><b>${esc(B.title)}</b><span>${esc(B.sub)}</span></span></a>`);
+      <a class="hh-tile hh-tile--byb" href="${B.url}"><img src="${IMG}th-byb.jpg?v=2" alt=""><span class="hh-tile__txt"><b>${esc(B.title)}</b><span>${esc(B.sub)}</span></span></a>`);
     const K = CONFIG.karisma, g2 = gridOf('competitions') || gridOf('maps');
     if (!K || !g2 || root.querySelector('#hh-karisma')) return;
     const comp = root.querySelector('.hh-tile img[data-src="competitions"]'); const last = comp && comp.closest('.hh-tile');
     const tile = document.createElement('button'); tile.type = 'button'; tile.className = 'hh-tile hh-tile--karisma'; tile.dataset.open = 'hh-karisma';
-    tile.innerHTML = `<img src="${IMG}th-karisma.jpg" alt=""><span class="hh-tile__txt"><b>${esc(K.title)}</b><span>${esc(K.sub)}</span></span>`;
+    tile.innerHTML = `<img src="${IMG}th-karisma.jpg?v=2" alt=""><span class="hh-tile__txt"><b>${esc(K.title)}</b><span>${esc(K.sub)}</span></span>`;
     if (last) last.before(tile); else g2.appendChild(tile);
     const apple = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8 2.1-1.2 2.9-2.4c.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.5-1-2.5-3.8zM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.9-1 2.9 1.1.1 2.2-.6 2.8-1.4z"/></svg>';
     const play = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5v17l10-8.5-10-8.5z"/><path d="M5 3.5l13.5 7.6a1 1 0 0 1 0 1.8L5 20.5"/></svg>';
