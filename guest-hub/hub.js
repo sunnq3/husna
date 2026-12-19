@@ -30,6 +30,8 @@
     emails: [
       { title: 'Before You Board',                 date: 'Dec 4',  added: '2026-12-04', url: 'http://eepurl.com/DiI9UYjRul' },
       { title: 'Pack list',                        date: 'Dec 2',  added: '2026-12-02', url: 'http://eepurl.com/DThRO1QTau' },
+      { title: 'Duas Before Travel',                date: 'Dec 18', added: '2026-12-18', url: 'https://mailchi.mp/414e65713e40/a-must-read-before-you-travel' },
+      { title: 'Husna Giveback: Look what you did!', date: 'Dec 10', added: '2026-12-10', url: 'https://mailchi.mp/623d6f715eb7/look-what-you-did' },
       { title: 'Competitions',                     date: 'Nov 23', added: '2026-11-23', url: 'http://eepurl.com/v6eFz44XcZ' },
       { title: '30 families in Gaza need shelter',  date: 'Nov 17', added: '2026-11-17', url: 'http://eepurl.com/7XaQXQMnuN' },
       { title: 'Special guests announcement',     date: 'Nov 7',  added: '2026-11-07', url: 'http://eepurl.com/CaUkaMZ1he' },
@@ -105,11 +107,12 @@
 
     // Karisma app sheet (At the resort): dinner reservations are made in the resort's app.
     karisma: {
-      title: 'Karisma app', sub: 'Restaurant hours & menus',
-      lead: 'The resort\u2019s Karisma Hotels & Resorts app has every restaurant\u2019s opening hours and menus, so you can plan where to eat each day. Download it before you arrive.',
+      title: 'Karisma app', sub: 'Dinner reservations & menus',
+      lead: 'Dinner at the \u00e0 la carte restaurants is reserved in the resort\u2019s Karisma Hotels & Resorts app. It also has every restaurant\u2019s opening hours and menus. Download it and sign in with your room once you have checked in.',
+      window: 'Reservations open daily 9 AM \u2013 3 PM, for that evening.',
       ios: 'https://apps.apple.com/ca/app/karisma-hotels-resorts/id1457603752',
       android: 'https://play.google.com/store/apps/details?id=com.potokapp.gakarisma&hl=en_CA',
-      note: 'Dinner reservations are made separately \u2014 the QR code and link are coming to this page.'
+      note: 'The buffet at Explorer\u2019s Table never needs a reservation.'
     },
 
     // Packing checklist (Checklist tile), from the "What Do I Pack?" email. Checked items persist on the guest's phone. Edit here; no WordPress change needed.
