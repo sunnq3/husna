@@ -4,9 +4,18 @@
      Author: Saaima Saleh · Do not copy, redistribute or reuse without written permission.
      ============================================================ · © 2026 Saaima Saleh -->
 
-<!-- Styles and behaviour are hosted on GitHub -->
-<link rel="stylesheet" href="https://sunnq3.github.io/husna/guest-hub/hub.css">
-<script src="https://sunnq3.github.io/husna/guest-hub/hub.js" defer></script>
+<!-- Styles and behaviour are hosted on GitHub. Loaded with a version stamp that changes every 5 minutes,
+     so WordPress optimizers and browsers can never hold on to an old copy · © 2026 Saaima Saleh -->
+<script>
+(function (base, v) {
+  var css = document.createElement('link');
+  css.rel = 'stylesheet'; css.href = base + 'hub.css?v=' + v;
+  document.head.appendChild(css);
+  var js = document.createElement('script');
+  js.src = base + 'hub.js?v=' + v; js.defer = true;
+  document.head.appendChild(js);
+})('https://sunnq3.github.io/husna/guest-hub/', Math.floor(Date.now() / 300000));
+</script>
 
 <!-- Loading screen: shown until hub.css has arrived, so nothing unstyled ever flashes · © 2026 Saaima Saleh -->
 <style>.hh-boot{visibility:hidden}
