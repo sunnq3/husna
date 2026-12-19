@@ -28,10 +28,10 @@
     },
     // Newest first. "added" drives the NEW badge. Optional "until" hides the row after that date.
     emails: [
-      { title: 'Before You Board',                 date: 'Dec 4',  added: '2026-12-04', url: 'http://eepurl.com/DiI9UYjRul' },
-      { title: 'Pack list',                        date: 'Dec 2',  added: '2026-12-02', url: 'http://eepurl.com/DThRO1QTau' },
       { title: 'Duas Before Travel',                date: 'Dec 18', added: '2026-12-18', url: 'https://mailchi.mp/414e65713e40/a-must-read-before-you-travel' },
       { title: 'Husna Giveback: Look what you did!', date: 'Dec 10', added: '2026-12-10', url: 'https://mailchi.mp/623d6f715eb7/look-what-you-did' },
+      { title: 'Before You Board',                 date: 'Dec 4',  added: '2026-12-04', url: 'http://eepurl.com/DiI9UYjRul' },
+      { title: 'Pack list',                        date: 'Dec 2',  added: '2026-12-02', url: 'http://eepurl.com/DThRO1QTau' },
       { title: 'Competitions',                     date: 'Nov 23', added: '2026-11-23', url: 'http://eepurl.com/v6eFz44XcZ' },
       { title: '30 families in Gaza need shelter',  date: 'Nov 17', added: '2026-11-17', url: 'http://eepurl.com/7XaQXQMnuN' },
       { title: 'Special guests announcement',     date: 'Nov 7',  added: '2026-11-07', url: 'http://eepurl.com/CaUkaMZ1he' },
@@ -49,7 +49,7 @@
       { title: 'Travel insurance',                date: 'Sep 17', added: '2026-09-17', url: 'http://eepurl.com/ICnFLOV5R8' },
       { title: 'Who is coming with you to Punta Cana?', date: 'Sep 11', added: '2026-09-11', url: 'http://eepurl.com/wOC62d9CQ_' },
       { title: 'Early arrival & late departure',  date: 'Sep 4',  added: '2026-09-04', url: 'http://eepurl.com/Hf8EmHG_Ps' },
-      { title: 'Welcome to Beach & Beyond 10',    date: 'Aug 20', added: '2026-08-20', url: 'http://eepurl.com/g_yoOcaoBU' }
+      { title: 'Welcome to Beach & Beyond 10',    date: 'Aug 20', added: '2026-08-20', url: 'http://eepurl.com/g_yoOcaoBU' },
     ],
 
     // FAQ (FAQ button). Rendered by JS and replaces whatever is pasted in WordPress. Edit here; no WordPress change needed.
@@ -313,7 +313,7 @@
     let lastVisit = null;
     try { lastVisit = localStorage.getItem(LS); } catch(e){}
     const todayISO = new Date().toISOString().slice(0,10);
-    const live = CONFIG.emails.filter(e => !e.until || e.until >= todayISO);
+    const live = CONFIG.emails.filter(e => !e.until || e.until >= todayISO).sort((a, b) => (b.added || '').localeCompare(a.added || ''));   // newest first whatever the order above
     const isNew = e => lastVisit && e.added > lastVisit;
     const newCount = live.filter(isNew).length;
 
