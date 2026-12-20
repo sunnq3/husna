@@ -239,6 +239,7 @@
     excursions: {
       book:     'https://husnabrx.com/excursions/',
       whatsapp: 'https://wa.me/18095011178',
+      inPerson: 'Book in person only \u2014 BRX table in the lobby, 8 AM \u2013 6 PM',   // set to '' to bring the online booking buttons back
       intro:    'Pickup from the resort lobby. Tap one for dates and times.',
       items: [
         { id: 'cruise', title: 'Sunshine Cruise + Blue Hole', img: 'ex-cruise.jpg',
@@ -372,7 +373,7 @@
         <p class="hh-exhelp">Questions? <a href="${X.whatsapp}" ${ext}>WhatsApp BRX</a></p>
       </div>
       <div class="hh-full__cta">
-        <a class="hh-btn hh-btn--primary" href="${X.book}" ${ext}>Book on husnabrx.com ${ico.out}</a>
+        ${X.inPerson ? `<span class="hh-cta__note">${esc(X.inPerson)}</span>` : `<a class="hh-btn hh-btn--primary" href="${X.book}" ${ext}>Book on husnabrx.com ${ico.out}</a>`}
       </div>
     </dialog>`;
 
@@ -393,9 +394,9 @@
         ${it.options ? `
         <span class="hh-eyebrow">Choose a swim</span>
         <div class="hh-exbox">${it.options.map(o => `
-          <a class="hh-slot" href="${o.url}" ${ext}><span><b>${esc(o.title)}</b><span>${esc(o.meta)}</span></span><em>Book ↗</em></a>`).join('')}
-        </div>` : `
-        <a class="hh-btn hh-btn--primary" href="${it.url}" ${ext}>View &amp; book ${ico.out}</a>`}
+          ${X.inPerson ? `<div class="hh-slot"><span><b>${esc(o.title)}</b><span>${esc(o.meta)}</span></span></div>` : `<a class="hh-slot" href="${o.url}" ${ext}><span><b>${esc(o.title)}</b><span>${esc(o.meta)}</span></span><em>Book ↗</em></a>`}`).join('')}
+        </div>` : ''}
+        ${X.inPerson ? `<span class="hh-cta__note">${esc(X.inPerson)}</span>` : (it.options ? '' : `<a class="hh-btn hh-btn--primary" href="${it.url}" ${ext}>View &amp; book ${ico.out}</a>`)}
       </div>
     </dialog>`;
 

@@ -323,6 +323,9 @@ body:has(#husna-hub) .elementor-widget-html{margin-bottom:0 !important}
   #husna-hub .hh-notes{margin:0;padding:0 0 0 18px;display:flex;flex-direction:column;gap:6px;font-size:13.5px;line-height:1.4;font-weight:300}
   #husna-hub .hh-notes li::marker{color:var(--blue)}
 
+  #husna-hub .hh-cta__note{display:block;text-align:center;font-family:var(--font-head);font-size:13px;font-weight:600;line-height:1.3;color:var(--blue-deep);background:var(--blue-mist);border-radius:12px;padding:12px 14px}
+  #husna-hub div.hh-slot{cursor:default}
+
   /* contact panel: grouped by who answers what · © 2026 Saaima Saleh */
   #husna-hub .hh-contactp .hh-dlg__body{gap:18px}
   #husna-hub .hh-cg{display:flex;flex-direction:column;gap:10px}
